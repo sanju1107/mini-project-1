@@ -38,6 +38,9 @@ receipt_msg = (
     f"------ THANK U FOR SHOPPING------"
 )
 print(receipt_msg)
+with open("C:\\Users\\Welcome\\Desktop\\7_11 bills.txt",'a', encoding="utf_8") as file:
+          file.write(receipt_msg)
+
 
 a = input("\n Would u like the recipt sent to ur whatsapp (yes/no)").lower().strip()
 if a == "yes":
